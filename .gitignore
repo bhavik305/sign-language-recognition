@@ -1,0 +1,5 @@
+signenv/
+__pycache__/
+*.pyc
+archive (1)/
+*.zip
